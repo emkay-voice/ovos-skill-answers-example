@@ -1,6 +1,10 @@
 {
   "skill_id": "ovos-skill-answers-example.emkay-voice",
   "source": "https://github.com/emkay-voice/ovos-skill-answers-example",
+  "package_name": "ovos-skill-answers-example",
+  "pip_spec": "ovos-skill-answers-example",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
   "name": "Tes propres réponses",
   "description": "Répond à tes propres questions – où sont les clés, quand passent les poubelles – à partir d'une liste que tu écris.",
   "examples": [

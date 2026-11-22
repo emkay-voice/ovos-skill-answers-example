@@ -1,6 +1,10 @@
 {
   "skill_id": "ovos-skill-answers-example.emkay-voice",
   "source": "https://github.com/emkay-voice/ovos-skill-answers-example",
+  "package_name": "ovos-skill-answers-example",
+  "pip_spec": "ovos-skill-answers-example",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
   "name": "Le tue risposte",
   "description": "Risponde alle tue domande – dove sono le chiavi, quando passa la spazzatura – da un elenco che scrivi tu.",
   "examples": [
