@@ -1,4 +1,4 @@
-# Your own answers
+# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> Your own answers
 
 Ask **"where are the spare keys?"** and the skill answers *"In the blue bowl in
 the hall."* – or anything else you write in `answers.list`, one line each,
@@ -68,3 +68,7 @@ store's nightly test does the rest – <https://dev.emkay.ai/#store>.
 
 More on writing skills:
 [the OpenVoiceOS technical manual](https://openvoiceos.github.io/ovos-technical-manual/).
+
+## License
+
+Apache-2.0

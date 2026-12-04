@@ -16,5 +16,6 @@
     "questions",
     "answers",
     "emkay"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-answers-example/main/icon.png"
 }
